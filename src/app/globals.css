@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  /* 🔥 BRAND COLORS */
+  --primary: #006E6F;
+  --dark: #26344F;
+  --accent: #ECCA81;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* 🔥 REGISTER KE TAILWIND */
+  --color-primary: var(--primary);
+  --color-dark: var(--dark);
+  --color-accent: var(--accent);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+
+    /* optional: adjust dark mode */
+    --primary: #0a8b8c;
+    --dark: #1a2438;
+    --accent: #e6c06f;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
