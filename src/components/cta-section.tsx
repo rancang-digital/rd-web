@@ -44,7 +44,7 @@ export default function CTASection() {
                   target="_blank"
                   className="rounded-xl bg-[#ECCA81] px-8 py-3 font-bold text-[#26344F] shadow-lg hover:opacity-90 transition"
                 >
-                  Konsultasi Gratis via WhatsApp
+                  Chat WhatsApp Sekarang
                 </a>
 
                 <a

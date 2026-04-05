@@ -3,7 +3,7 @@
 const navigation = {
   main: [
     { name: "Home", href: "#home" },
-    { name: "Portofolio", href: "#portfolio" },
+    { name: "Portofolio", href: "#portofolio" },
     { name: "Services", href: "#services " },
     { name: "Contact", href: "#contact" },
   ],

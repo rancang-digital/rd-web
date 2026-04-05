@@ -23,8 +23,8 @@ export default function HeroSection() {
 
               {/* Title */}
               <h1 className="mt-24 text-5xl font-bold tracking-tight text-white sm:mt-10 sm:text-7xl leading-tight">
-                Website & Sistem yang membantu{" "}
-                <span className="text-accent">bisnis Anda berkembang</span>
+                Ubah Website Anda Jadi Mesin{" "}
+                <span className="text-accent">Penghasil Leads & Penjualan</span>
               </h1>
 
               {/* Subtitle */}
@@ -39,14 +39,14 @@ export default function HeroSection() {
                   href="#"
                   className="rounded-lg bg-primary px-6 py-3 text-sm font-semibold text-white shadow hover:bg-primary/90 transition"
                 >
-                  Konsultasi Gratis
+                  Konsultasi Gratis Sekarang
                 </a>
 
                 <a
-                  href="#"
+                  href="#portofolio"
                   className="text-sm font-semibold text-accent hover:underline"
                 >
-                  Lihat Portfolio →
+                  Lihat Portofolio →
                 </a>
               </div>
             </div>

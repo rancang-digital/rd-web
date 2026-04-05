@@ -5,7 +5,7 @@ import { Dialog, DialogPanel } from "@headlessui/react";
 
 const navigation = [
   { name: "Home", href: "#home" },
-  { name: "Portfolio", href: "#portfolio" },
+  { name: "Portofolio", href: "#portofolio" },
   { name: "Services", href: "#services" },
   { name: "Contact", href: "#contact" },
 ];

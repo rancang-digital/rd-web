@@ -5,7 +5,7 @@ export default function PortfolioSection() {
   const projects = [
     {
       id: 1,
-      title: "Landing Page E-Commerce",
+      title: "Landing Page E-Commerce Meningkatkan konversi 2x lipat",
       category: "Landing Page",
       image: "/images/portofolio/landing-page.png",
       description: "Website penjualan online dengan konversi tinggi",
@@ -26,7 +26,7 @@ export default function PortfolioSection() {
     },
   ];
   return (
-    <section id="portfolio" className="py-20 px-4 bg-white">
+    <section id="portofolio" className="py-20 px-4 bg-white">
       <div className="max-w-7xl mx-auto">
         {/* HEADER */}
         <div className="text-center mb-16">
@@ -34,7 +34,7 @@ export default function PortfolioSection() {
             Karya Kami
           </p>
 
-          <h2 className="text-[#26344F]">Portfolio</h2>
+          <h2 className="text-[#26344F]">Portofolio</h2>
 
           <p className="text-gray-600">
             Beberapa project yang telah membantu bisnis klien kami berkembang
@@ -90,23 +90,7 @@ export default function PortfolioSection() {
           ))}
         </div>
 
-        {/* CTA */}
-        <div className="text-center mt-12">
-          <button
-            className="bg-primary hover:bg-primary/90 text-white rounded-full px-8"
-            onClick={() => {
-              const phone = "62812345678";
-              const message =
-                "Halo, saya ingin melihat portfolio lengkap Rancang Digital";
-              window.open(
-                `https://wa.me/${phone}?text=${encodeURIComponent(message)}`,
-                "_blank",
-              );
-            }}
-          >
-            Lihat Semua Project
-          </button>
-        </div>
+       
       </div>
     </section>
   );
