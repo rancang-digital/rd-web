@@ -37,7 +37,7 @@ export default function TestimoniSection() {
       {/* Testimoni 3 */}
       <div className="p-6 rounded-xl border shadow-sm text-left">
         <p className="text-gray-700 mb-4">
-          "Website company profile kami jadi lebih profesional dan dipercaya klien.dan mendapatkan pelanggan jadi lebih cepat"
+          "Website company profile kami jadi lebih profesional dan dipercaya klien dan mendapatkan pelanggan jadi lebih cepat"
         </p>
         <h4 className="font-semibold text-[#26344F]">Ali</h4>
         <p className="text-sm text-gray-500">Marketing Manager</p>

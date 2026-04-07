@@ -3,45 +3,45 @@ import Image from "next/image";
 
 export default function PortfolioSection() {
   const projects = [
-    {
-      id: 1,
-      title: "Landing Page E-Commerce Meningkatkan konversi 2x lipat",
-      category: "Landing Page",
-      image: "/images/portofolio/landing-page.png",
-      description: "Website penjualan online dengan konversi tinggi",
-    },
-    {
-      id: 2,
-      title: "Company Profile Startup Tech",
-      category: "Company Profile",
-      image: "/images/portofolio/company-profile.png",
-      description: "Website profesional untuk startup teknologi",
-    },
-    {
-      id: 3,
-      title: "Dashboard Manajemen Bisnis",
-      category: "Admin Dashboard",
-      image: "/images/portofolio/admin-dashboard.png",
-      description: "Sistem dashboard untuk monitoring bisnis real-time",
-    },
+   {
+    id: 1,
+    title: "Landing Page E-Commerce Meningkatkan Konversi hingga 2x",
+    category: "Landing Page",
+    image: "/images/portofolio/landing-page.png",
+    description: "Website penjualan online dengan fokus meningkatkan leads & closing",
+  },
+  {
+    id: 2,
+    title: "Company Profile Profesional untuk Meningkatkan Kepercayaan Klien",
+    category: "Company Profile",
+    image: "/images/portofolio/company-profile.png",
+    description: "Membantu bisnis tampil lebih kredibel dan dipercaya",
+  },
+  {
+    id: 3,
+    title: "Dashboard Manajemen Bisnis untuk Monitoring Real-Time",
+    category: "Admin Dashboard",
+    image: "/images/portofolio/admin-dashboard.png",
+    description: "Sistem untuk memantau operasional bisnis secara efisien",
+  },
   ];
   return (
     <section id="portofolio" className="py-20 px-4 bg-white">
       <div className="max-w-7xl mx-auto">
         {/* HEADER */}
         <div className="text-center mb-16">
-  <p className="text-sm sm:text-base font-semibold text-[#0A8B8C] mb-2">
-    Karya Kami
-  </p>
+          <p className="text-sm sm:text-base font-semibold text-[#0A8B8C] mb-2">
+            Karya Kami
+          </p>
 
-  <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#26344F] mb-4">
-    Portofolio
-  </h2>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#26344F] mb-4">
+            Portofolio
+          </h2>
 
-  <p className="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto">
-    Beberapa project yang telah membantu bisnis klien kami berkembang
-  </p>
-</div>
+          <p className="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto">
+            Beberapa project yang telah membantu bisnis klien kami berkembang
+          </p>
+        </div>
 
         {/* GRID */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -78,7 +78,7 @@ export default function PortfolioSection() {
                 <button
                   className="text-primary hover:bg-primary/10 gap-2 p-0 h-auto font-semibold"
                   onClick={() => {
-                    const phone = "62812345678";
+                    const phone = "+6281255321955";
                     const message = `Halo, saya ingin melihat detail project ${project.title}`;
                     window.open(
                       `https://wa.me/${phone}?text=${encodeURIComponent(message)}`,
