@@ -30,16 +30,18 @@ export default function PortfolioSection() {
       <div className="max-w-7xl mx-auto">
         {/* HEADER */}
         <div className="text-center mb-16">
-          <p className="text-[#26344F]  font-semibold text-lg mb-2">
-            Karya Kami
-          </p>
+  <p className="text-sm sm:text-base font-semibold text-[#0A8B8C] mb-2">
+    Karya Kami
+  </p>
 
-          <h2 className="text-[#26344F]">Portofolio</h2>
+  <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#26344F] mb-4">
+    Portofolio
+  </h2>
 
-          <p className="text-gray-600">
-            Beberapa project yang telah membantu bisnis klien kami berkembang
-          </p>
-        </div>
+  <p className="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto">
+    Beberapa project yang telah membantu bisnis klien kami berkembang
+  </p>
+</div>
 
         {/* GRID */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
