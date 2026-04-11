@@ -84,6 +84,8 @@ export default function Footer() {
             className="h-10 w-auto"
           />
         </div>
+
+        {/* NAVIGATION */}
         <nav
           aria-label="Footer"
           className="-mb-6 flex flex-wrap justify-center gap-x-12 gap-y-3 text-sm/6"
@@ -92,25 +94,39 @@ export default function Footer() {
             <a
               key={item.name}
               href={item.href}
-              className="text-gray-400 hover:text-white"
+              className="text-gray-400 hover:text-white transition-colors"
             >
               {item.name}
             </a>
           ))}
         </nav>
-        <div className="mt-16 flex justify-center gap-x-10">
+
+        {/* LOCAL SEO TEXT SECTION */}
+        <div className="mt-16 text-center">
+          <p className="mx-auto max-w-2xl text-base text-gray-300 leading-relaxed italic">
+            "Jasa Pembuatan Website Sukoharjo & Konsultan IT Solo Terbaik untuk Transformasi Digital Bisnis Anda."
+          </p>
+          <p className="mt-2 text-xs text-gray-500 uppercase tracking-widest">
+            Berbasis di Polokarto, Kabupaten Sukoharjo
+          </p>
+        </div>
+
+        {/* SOCIAL ICONS */}
+        <div className="mt-10 flex justify-center gap-x-10">
           {navigation.social.map((item) => (
             <a
               key={item.name}
               href={item.href}
-              className="text-gray-400 hover:text-white"
+              className="text-gray-400 hover:text-white transition-colors"
             >
               <span className="sr-only">{item.name}</span>
               <item.icon aria-hidden="true" className="size-6" />
             </a>
           ))}
         </div>
-        <div className="mt-10 text-center">
+
+        {/* COPYRIGHT */}
+        <div className="mt-10 text-center border-t border-gray-700/50 pt-8">
           <p className="text-sm text-gray-500">
             &copy; {new Date().getFullYear()} Rancang Digital. All rights
             reserved.
