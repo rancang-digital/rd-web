@@ -40,7 +40,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       "longitude": 110.88706055295769
     },
     "url": "https://rancangdigital.my.id",
-    "telephone": "+628123456789", // Opsional: Tambahkan nomor WA Anda
+    "telephone": "+6281263099617", // Opsional: Tambahkan nomor WA Anda
     "priceRange": "$$" 
   };
 

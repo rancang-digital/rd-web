@@ -86,14 +86,14 @@ export default function HeroSection() {
             </div>
             
           </div>
-          <div className="mx-auto mt-16 flex max-w-2xl sm:mt-24 lg:mt-0 lg:mr-0 lg:ml-10 lg:max-w-none lg:flex-none xl:ml-32">
+          <div className="mx-auto mt-16 flex max-w-2xl sm:mt-24 lg:mt-0 lg:mr-0 lg:ml-10 lg:max-w-none lg:flex-none xl:ml-32 ">
             <div className="max-w-3xl flex-none sm:max-w-5xl lg:max-w-none">
               <img
                 alt="App screenshot"
-                src="/images/dashboard.png"
+                src="/images/dashboard_landingpage.png"
                 width={2432}
                 height={1442}
-                className="w-304 rounded-md bg-white/5 shadow-2xl ring-1 ring-white/10"
+                className="w-361 rounded-md bg-white/5 shadow-2xl ring-1 ring-white/10"
               />
             </div>
           </div>
