@@ -4,10 +4,11 @@ import { useState } from "react";
 import { Dialog, DialogPanel } from "@headlessui/react";
 
 const navigation = [
-  { name: "Home", href: "#home" },
-  { name: "Portofolio", href: "#portofolio" },
-  { name: "Services", href: "#services" },
-  { name: "Contact", href: "#contact" },
+  { name: "Home", href: "/#home" },
+  { name: "Portofolio", href: "/#portofolio" },
+  { name: "Services", href: "/#services" },
+  { name: "Contact", href: "/#contact" },
+  { name: 'Blog', href: '/blog' }, // Tetap ke halaman blog
 ];
 
 export default function Navbar() {
@@ -22,7 +23,7 @@ export default function Navbar() {
       <nav className="flex items-center justify-between px-4 py-4 lg:px-8 max-w-7xl mx-auto">
         {/* LOGO */}
         <div className="flex flex-1">
-          <a href="#" className="flex items-center">
+          <a href="/#home" className="flex items-center">
             <img
               src="/images/logo.png" // Ganti dengan path logo kamu
               alt="RancangDigital"

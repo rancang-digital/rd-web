@@ -54,20 +54,21 @@ export default function HeroSection() {
           <div className="mx-auto max-w-2xl shrink-0 lg:mx-0 lg:pt-8">
             <div className="mt-10 sm:mt-12 lg:mt-0">
               <div className="mb-6 flex justify-center lg:justify-start">
-              <span className="rounded-full px-4 py-1 text-sm text-gray-300 ring-1 ring-white/10">
-                Solusi Digital untuk Bisnis Anda
-              </span>
+                <span className="rounded-full px-4 py-1 text-sm text-gray-300 ring-1 ring-white/10">
+                  Solusi Digital untuk Bisnis Anda
+                </span>
+              </div>
             </div>
-            </div>
-             <h1 className="text-4xl font-bold text-white sm:text-6xl leading-tight">
-              Website untuk UMKM & bisnis jasa{" "}
+            <h1 className="text-4xl font-bold text-white sm:text-6xl leading-tight">
+              Bawa Produk Lokal Melampaui Batas Negara.{" "}
               <span className="text-accent">
-                yang ingin mendapatkan lebih banyak pelanggan
+                Raih Peluang Ekspor 24/7 dengan Website yang Teroptimasi Secara
+                Global.
               </span>
             </h1>
             <p className="mt-8 text-lg font-medium text-pretty text-gray-400 sm:text-xl/8">
-              Kami bantu bisnis Anda meningkatkan leads hingga 2x dengan website
-              yang cepat, profesional, dan fokus menghasilkan penjualan
+              Jangan Tunggu Kompetitor Mendahului Anda. Siapkan etalase digital
+              Anda dan mulailah menerima inquiry dari pasar global hari ini.
             </p>
             <div className="mt-10 flex items-center gap-x-6">
               <a
@@ -84,7 +85,6 @@ export default function HeroSection() {
                 Lihat Portofolio →
               </a>
             </div>
-            
           </div>
           <div className="mx-auto mt-16 flex max-w-2xl sm:mt-24 lg:mt-0 lg:mr-0 lg:ml-10 lg:max-w-none lg:flex-none xl:ml-32 ">
             <div className="max-w-3xl flex-none sm:max-w-5xl lg:max-w-none">

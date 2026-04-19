@@ -1,3 +1,4 @@
+import BlogSection from "@/components/blog-section";
 import CTASection from "@/components/cta-section";
 import Footer from "@/components/footer";
 import HeroSection from "@/components/hero-section";
@@ -15,9 +16,11 @@ export default function Home() {
           <HeroSection/>
                     <TrustbarSection/>
 
+
           <SocialproofSection/>
           <PortfolioSection/>
           <ServicesSection/>
+          <BlogSection/>
 
           <TestimoniSection/>
           <CTASection/>
