@@ -11,8 +11,7 @@ export default function TestimoniSection() {
     </h2>
 
     <p className="text-gray-600 mb-12">
-      Kami tidak hanya membuat website, tapi membantu bisnis berkembang
-    </p>
+Lebih dari sekadar website, kami merancang gerbang digital yang menghubungkan produk lokal Anda dengan buyer mancanegara.    </p>
 
     <div className="grid md:grid-cols-3 gap-8">
       

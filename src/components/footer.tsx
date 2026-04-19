@@ -2,10 +2,12 @@
 
 const navigation = {
   main: [
-    { name: "Home", href: "#home" },
-    { name: "Portofolio", href: "#portofolio" },
-    { name: "Services", href: "#services " },
-    { name: "Contact", href: "#contact" },
+    { name: "Home", href: "/#home" },
+    { name: "Portofolio", href: "/#portofolio" },
+    { name: "Services", href: "/#services " },
+    { name: "Contact", href: "/#contact" },
+        { name: "Blog", href: "/blog" },
+
   ],
   social: [
     {

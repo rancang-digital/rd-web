@@ -17,17 +17,17 @@ export default function CTASection() {
             <div className="relative">
               {/* TITLE */}
               <h2 className="text-3xl sm:text-4xl font-bold text-white leading-tight">
-                Siap Meningkatkan Bisnis Anda?
-                <br />
+                Siap Menembus Pasar Dunia? <br />
                 <span className="text-[#ECCA81]">
-                  Mulai dari Website & Sistem yang Menghasilkan
+                  Bangun Infrastruktur Digital yang Mengubah Klik Menjadi
+                  Kontrak Ekspor.
                 </span>
               </h2>
 
               {/* DESC */}
               <p className="mt-5 text-white/80 max-w-xl mx-auto">
-                Konsultasikan kebutuhan bisnis Anda sekarang. Kami bantu dari
-                nol sampai siap digunakan dan menghasilkan pelanggan.
+                Konsultasi Gratis: Bangun Infrastruktur Digital Anda dari Nol
+                hingga Siap Beroperasi di Pasar Global.
               </p>
 
               {/* TRUST */}
